@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>OutSystems.NssUniversalDocumenttoPDFConverter</name>
+    </assembly>
+    <members>
+        <member name="M:OutSystems.NssUniversalDocumenttoPDFConverter.IssUniversalDocumenttoPDFConverter.MssConvertBase64ToPdf(System.String,System.Byte[]@,System.String@,System.String@)">
+            <summary>
+            Converts a Base64-encoded document into a PDF with automatic format detection (DOCX, XLSX, TXT, Images, or PDF).
+            </summary>
+            <param name="ssBase64String">Base64 encoded string representing the file.
+            The string may contain data URI prefixes and line breaks — they will be automatically sanitized.</param>
+            <param name="ssFileBinary">Output file binary ready for download or storage.</param>
+            <param name="ssMimeType">Detected MIME type of the file (e.g. application/pdf, image/png).</param>
+            <param name="ssFileExtension">Suggested file extension based on detected file format (.pdf, .png, .jpg, .gif).</param>
+        </member>
+        <member name="M:OutSystems.NssUniversalDocumenttoPDFConverter.IssUniversalDocumenttoPDFConverter.MssConvertBinaryToPdf(System.Byte[],System.String@,System.String@,System.Byte[]@)">
+            <summary>
+            Converts a binary file into a PDF with automatic format detection (DOCX, XLSX, TXT, Images, or PDF).
+            </summary>
+            <param name="ssBinaryData"></param>
+            <param name="ssFileExtension"></param>
+            <param name="ssMimeType"></param>
+            <param name="ssFileBinary"></param>
+        </member>
+        <member name="T:Base64PdfExtensionTests.TestCadConversion">
+            <summary>
+            Script de teste para conversão CAD com arquivos reais
+            </summary>
+        </member>
+    </members>
+</doc>

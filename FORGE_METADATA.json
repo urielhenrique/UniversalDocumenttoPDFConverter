@@ -1,0 +1,21 @@
+{
+  "name": "Universal Document to PDF Converter",
+  "version": "1.0.0",
+  "summary": "Convert DOCX, XLSX, TXT and Images to PDF using secure server-side processing in OutSystems.",
+  "description": "Universal Document to PDF Converter allows OutSystems applications to convert multiple document formats into PDF automatically using server-side processing.\n\nSupported formats:\n- DOCX\n- XLSX\n- TXT\n- PNG\n- JPG\n- BMP\n- GIF\n- TIFF (multi-page supported)\n- PDF (pass-through)\n\nKey Features:\n- Automatic format detection\n- Base64 and Binary input support\n- Thread-safe processing\n- Timeout protection\n- File size validation (100MB limit)\n- No external APIs required\n- 100% open-source (MIT License)\n\nIdeal for document management systems, file upload portals, reporting applications and workflow automation.",
+  "category": "Documents",
+  "tags": [
+    "pdf",
+    "document conversion",
+    "docx",
+    "xlsx",
+    "image to pdf",
+    "tiff",
+    "txt",
+    "file converter"
+  ],
+  "license": "MIT",
+  "compatiblePlatforms": [
+    "OutSystems 11"
+  ]
+}
